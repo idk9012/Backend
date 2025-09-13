@@ -1,0 +1,89 @@
+[
+    {
+        "index": 0,
+        "timestamp": "2025-09-08T20:18:10.194522",
+        "citizen_id": "GENESIS",
+        "data": {
+            "type": "Genesis Block",
+            "fields": {
+                "message": "Initial block of the Citizen Data Vault Blockchain"
+            }
+        },
+        "action": "initialize",
+        "authorized_by": "System",
+        "previous_hash": "0",
+        "current_hash": "e3e6331338b45fa94dcf88531615e9c9ed3f3430dbe291af704b24239f7d9e09"
+    },
+    {
+        "index": 1,
+        "timestamp": "2025-09-08T20:18:10.196340",
+        "citizen_id": "EG-12345678901234",
+        "data": {
+            "type": "National ID",
+            "fields": {
+                "full_name": "Ahmed Mohamed",
+                "date_of_birth": "1995-05-20",
+                "place_of_birth": "Giza, Egypt",
+                "gender": "Male",
+                "address": "456 Nile St, Giza, Egypt"
+            }
+        },
+        "action": "register",
+        "authorized_by": "Ministry of Interior",
+        "previous_hash": "e3e6331338b45fa94dcf88531615e9c9ed3f3430dbe291af704b24239f7d9e09",
+        "current_hash": "265adf3d7fa3f8d9e2dcdc3ac5cd0068385422e3f9c6ab7876ac05ac07adc526"
+    },
+    {
+        "index": 2,
+        "timestamp": "2025-09-08T20:18:10.196463",
+        "citizen_id": "EG-12345678901234",
+        "data": {
+            "type": "Vaccination Record",
+            "fields": {
+                "vaccine_name": "Influenza Vaccine",
+                "dose_number": 1,
+                "date_administered": "2024-01-15",
+                "administered_by": "Giza Public Hospital"
+            }
+        },
+        "action": "add",
+        "authorized_by": "Ministry of Health",
+        "previous_hash": "265adf3d7fa3f8d9e2dcdc3ac5cd0068385422e3f9c6ab7876ac05ac07adc526",
+        "current_hash": "79c5580ed894375b1945be0d36dc49e19958eb293f0332d4139528c4b2eadcf7"
+    },
+    {
+        "index": 3,
+        "timestamp": "2025-09-08T20:18:10.196504",
+        "citizen_id": "EG-12345678901234",
+        "data": {
+            "type": "University Certificate",
+            "fields": {
+                "university_name": "Ain Shams University",
+                "degree": "Bachelor of Arts in Economics",
+                "graduation_date": "2017-07-01",
+                "major": "Economics"
+            }
+        },
+        "action": "add",
+        "authorized_by": "Ain Shams University",
+        "previous_hash": "79c5580ed894375b1945be0d36dc49e19958eb293f0332d4139528c4b2eadcf7",
+        "current_hash": "bf7b4bdbd76948e02a9fbe2302912201f8f6441cb22a0e068335c14f54fd5572"
+    },
+    {
+        "index": 4,
+        "timestamp": "2025-09-08T20:18:10.196535",
+        "citizen_id": "EG-12345678901234",
+        "data": {
+            "type": "Access Request",
+            "fields": {
+                "requested_data_type": "Vaccination Record",
+                "purpose": "Travel visa application",
+                "request_date": "2025-02-10"
+            }
+        },
+        "action": "access",
+        "authorized_by": "Ministry of Foreign Affairs",
+        "previous_hash": "bf7b4bdbd76948e02a9fbe2302912201f8f6441cb22a0e068335c14f54fd5572",
+        "current_hash": "31d6e223f10bbd649105961cbfbb42a55e8b226a9d99bae1c5fb860e0abeb2f1"
+    }
+]
